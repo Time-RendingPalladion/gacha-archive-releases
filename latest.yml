@@ -1,8 +1,8 @@
-version: 0.3.21
+version: 0.3.22
 files:
-  - url: gacha-archive-setup-0.3.21.exe
-    sha512: 3Y93uevq5yEITPmfHJRSgRTwR15uaw4BisL3Kg2pcG+Hi+AS5gjgHTmJQdDVnJPjgFes6VFR9xVL3p7XzWcL3g==
-    size: 95076303
-path: gacha-archive-setup-0.3.21.exe
-sha512: 3Y93uevq5yEITPmfHJRSgRTwR15uaw4BisL3Kg2pcG+Hi+AS5gjgHTmJQdDVnJPjgFes6VFR9xVL3p7XzWcL3g==
-releaseDate: '2026-09-16T00:58:06.568Z'
+  - url: gacha-archive-setup-0.3.22.exe
+    sha512: KydEgSaUjfX1IFFy/+HdSFn4HTEn+I0Ojsz/pHHXfpmEe2pa7xB7wwrMZIZraVFfqk/gV1cnFZUACP3zQa78PA==
+    size: 95084254
+path: gacha-archive-setup-0.3.22.exe
+sha512: KydEgSaUjfX1IFFy/+HdSFn4HTEn+I0Ojsz/pHHXfpmEe2pa7xB7wwrMZIZraVFfqk/gV1cnFZUACP3zQa78PA==
+releaseDate: '2026-12-06T12:31:38.058Z'
