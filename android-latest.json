@@ -1,8 +1,8 @@
 {
-  "versionCode": 25,
-  "versionName": "0.2.15",
-  "apkUrl": "https://github.com/Time-RendingPalladion/gacha-archive-releases/releases/download/v0.3.21/gacha-archive-android-25.apk",
-  "releaseUrl": "https://github.com/Time-RendingPalladion/gacha-archive-releases/releases/tag/v0.3.21",
-  "notes": "统一应用内图标与导出版本，完善操作反馈；严格校验导入记录，新增损坏档案保护及有效备份恢复；修复头像错配，改善手机窄屏和放大字体显示。",
-  "sha256": "4eaf9425d21db9056cab2ecaaae12588e1ef258a816776de4fdfe889e27bb82b"
+  "versionCode": 26,
+  "versionName": "0.2.16",
+  "apkUrl": "https://github.com/Time-RendingPalladion/gacha-archive-releases/releases/download/v0.3.22/gacha-archive-android-26.apk",
+  "releaseUrl": "https://github.com/Time-RendingPalladion/gacha-archive-releases/releases/tag/v0.3.22",
+  "notes": "绝区零读取后可用米哈游官方调频统计补全开服至今每个 S 级的时间、抽数与是否歪，最早一金不再显示「起点未知」；补全登录支持短信、密码和扫码；米游社账号与 UID 不匹配时提示切换；补齐新代理人头像。",
+  "sha256": "a471e22859867532ca63a972fc90ca319941132179b950bddfe983f39f3a1353"
 }
